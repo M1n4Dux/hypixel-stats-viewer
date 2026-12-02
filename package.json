@@ -1,0 +1,14 @@
+{
+  "name": "hypixel-stats-viewer",
+  "version": "1.0.0",
+  "description": "Lightweight personal Node.js CLI tool to view Hypixel player and SkyBlock stats using the official Hypixel API v2.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
